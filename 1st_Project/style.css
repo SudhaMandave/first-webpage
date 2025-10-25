@@ -1,0 +1,38 @@
+h1 {
+  color: blue;
+  text-align: center;
+  font-size: 50px;
+}
+p {
+  font-size: large;
+  text-align: center;
+  color: green;
+}
+
+.Contact {
+  background-color: #f2f2f2;
+  text-align: center;
+  padding: 20px;
+  border: 1px;
+  margin: 20px;
+}
+h2 {
+  color: aqua;
+  text-align: center;
+}
+form {
+  background-color: white;
+  text-align: center;
+  color: brown;
+  border: #f2f2f2;
+  border-radius: 5px;
+  text-align: center;
+}
+button {
+  background-color: green;
+  color: wheat;
+  padding: 20px;
+  border: none;
+  margin: 20px;
+  border-radius: 20px;
+}
